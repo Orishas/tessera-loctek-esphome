@@ -1,0 +1,33 @@
+id: loctek_esp
+version: 0.2.0
+api: "0.31"
+icon: desk
+maintainer: Orishas
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 40
+permissions:
+  home_assistant_actions: [button.press, number.set_value]
+tiles:
+  - id: desk
+    name: tile_name
+    icon: desk
+    sizes: {min: 1x1, max: 2x2}
+    memory: 7900
+    domains: [sensor]
+    attributes: [unit_of_measurement]
+    example: tile_example
+    preview: { title: "{name}", value: "{state} {unit_of_measurement}" }
+    from_device: true
+    options:
+      - {id: stop, kind: entity, domains: [button], matches: [stopp, stop, arreter, detener], label: stop}
+      - {id: sit, kind: entity, domains: [button], matches: [sitzen, sit, assis, sentado, zitten], label: sit}
+      - {id: stand, kind: entity, domains: [button], matches: [stehen, stand, debout, de_pie, staan], label: stand}
+      - {id: preset_1, kind: entity, domains: [button], matches: [position_1, preset_1, posicion_1, positie_1], label: preset_1}
+      - {id: preset_2, kind: entity, domains: [button], matches: [position_2, preset_2, posicion_2, positie_2], label: preset_2}
+      - {id: motion, kind: entity, domains: [sensor], matches: [bewegungsstatus, motion_status, etat_du_mouvement, estado_de_movimiento, bewegingsstatus], label: motion, hint: motion_hint}
+      - {id: target, kind: entity, domains: [number], attributes: [min, max, step, unit_of_measurement], matches: [zielhohe, zielhoehe, target_height, hauteur_cible, altura_objetivo, doelhoogte], label: target, hint: target_hint}

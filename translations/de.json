@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {
+    "choose_desk": "Tisch wählen",
+    "unavailable": "Nicht erreichbar",
+    "sit": "Sitzen",
+    "stand": "Stehen",
+    "preset_1": "1",
+    "preset_2": "2",
+    "stop": "Stopp",
+    "go": "Anfahren",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "failed": "Senden fehlgeschlagen",
+    "sent": "Ziel gesendet",
+    "busy": "Tisch fährt",
+    "need_stop": "Stopp fehlt",
+    "target": "Zielhöhe"
+  },
+  "app": {
+    "tile_example": "73,5 cm, Sitzen, Stehen",
+    "sit": "Sitzen",
+    "stand": "Stehen",
+    "preset_1": "Position 1",
+    "preset_2": "Position 2",
+    "name": "Loctek ESPHome",
+    "tile_name": "Loctek ESPHome",
+    "summary": "Zielhöhe einstellen, Sitzen, Stehen, Stopp und zwei Speicherplätze für LoctekMotion Desk v0.3.3.",
+    "stop": "Stopp",
+    "motion": "Bewegungsstatus",
+    "motion_hint": "Optional. Hebt die Höhe und Stopp bei einer Fahrt hervor.",
+    "target": "Zielhöhe",
+    "target_hint": "Höhe antippen, Ziel wählen und mit Anfahren bestätigen. Benötigt Stopp."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {
+    "choose_desk": "Choose the desk",
+    "unavailable": "Unavailable",
+    "sit": "Sit",
+    "stand": "Stand",
+    "preset_1": "1",
+    "preset_2": "2",
+    "stop": "Stop",
+    "go": "Move",
+    "cancel": "Cancel",
+    "close": "Close",
+    "failed": "Send failed",
+    "sent": "Target sent",
+    "busy": "Desk moving",
+    "need_stop": "Stop required",
+    "target": "Target height"
+  },
+  "app": {
+    "tile_example": "73.5 cm, Sit, Stand",
+    "sit": "Sit",
+    "stand": "Stand",
+    "preset_1": "Position 1",
+    "preset_2": "Position 2",
+    "name": "Loctek ESPHome",
+    "tile_name": "Loctek ESPHome",
+    "summary": "Set a target height, sit, stand, stop or recall two presets with LoctekMotion Desk v0.3.3.",
+    "stop": "Stop",
+    "motion": "Motion status",
+    "motion_hint": "Optional. Highlights the height and Stop during travel.",
+    "target": "Target height",
+    "target_hint": "Tap the height to select a target and confirm with Move. Requires Stop."
+  }
+}

@@ -1,0 +1,35 @@
+tiles:
+  - tile: desk
+    name: Desk
+    entity: sensor.desk_height
+    options: &all {stop: button.stop, sit: button.sit, stand: button.stand, preset_1: button.one, preset_2: button.two, motion: sensor.motion, target: number.target}
+    sizes: [2x2, 2x1, 1x2, 1x1]
+  - tile: desk
+    name: Moving
+    entity: sensor.desk_height
+    options: {stop: button.stop, sit: button.sit, stand: button.stand, motion: sensor.moving, target: number.target}
+    sizes: [2x2, 2x1]
+  - tile: desk
+    name: Offline
+    entity: sensor.offline
+    options: *all
+    sizes: [2x2, 1x1, 2x1]
+  - tile: desk
+    name: Inches
+    entity: sensor.inches
+    sizes: [1x1]
+  - tile: desk
+    name: No entity
+    sizes: [2x2]
+states:
+  sensor.desk_height: {state: "98.4", attributes: {friendly_name: Desk, unit_of_measurement: cm}}
+  sensor.motion: {state: Stillstand}
+  sensor.moving: {state: Hochfahren}
+  number.target: {state: "114", attributes: {min: 73.5, max: 123, step: 0.1, unit_of_measurement: cm}}
+  sensor.offline: {state: unavailable}
+  sensor.inches: {state: "38.7", attributes: {unit_of_measurement: in}}
+  button.stop: {state: unknown}
+  button.sit: {state: unknown}
+  button.stand: {state: unknown}
+  button.one: {state: unknown}
+  button.two: {state: unknown}

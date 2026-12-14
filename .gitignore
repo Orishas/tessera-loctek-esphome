@@ -1,0 +1,8 @@
+.superpowers/
+.preview/
+tests/run
+.preview-*/
+.DS_Store
+
+__pycache__/
+*.pyc
